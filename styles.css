@@ -1,3 +1,16 @@
+제공해주신 `styles.css` 파일의 테마 색상(주로 녹색 계열)을 새로운 색상 테마로 변경해 드릴게요.
+
+\*\*청록색/민트색 계열 (`#2ecc71`, `#27ae60`)\*\*을 **밝은 파랑/하늘색 계열**로 변경하는 것을 추천합니다.
+
+아래는 변경된 CSS 코드입니다.
+
+  - **주 색상 (Primary Color):** `#3498db` (밝은 파랑)
+  - **보조 색상 (Secondary Color):** `#2980b9` (짙은 파랑)
+  - **배경 하이라이트 색상 (Light Background/Hover):** `#eaf2f8` (아주 밝은 파랑/회색)
+
+<!-- end list -->
+
+```css
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,7 +19,8 @@
 }
 
 body {
-  background-color: #f0fff0;
+  /* 배경색 변경: 밝은 하늘색 */
+  background-color: #eaf8ff;
   color: #333;
   line-height: 1.6;
   min-height: 100vh;
@@ -20,8 +34,9 @@ body {
   background-color: white;
   border-radius: 25px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-  border-top: 10px solid #2ecc71;
-  border-bottom: 10px solid #2ecc71;
+  /* 테두리 색상 변경: 밝은 파랑 */
+  border-top: 10px solid #3498db;
+  border-bottom: 10px solid #3498db;
 }
 
 header {
@@ -35,7 +50,8 @@ header h1 {
   font-size: 2.2rem;
   margin-bottom: 0.5rem;
   font-weight: 700;
-  color: #27ae60;
+  /* 제목 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   letter-spacing: 1px;
 }
 
@@ -44,10 +60,11 @@ header:after {
   display: block;
   width: 100%;
   height: 2px;
+  /* 점선 색상 변경: 밝은 파랑 */
   background: repeating-linear-gradient(
     90deg,
-    #2ecc71,
-    #2ecc71 8px,
+    #3498db,
+    #3498db 8px,
     transparent 8px,
     transparent 16px
   );
@@ -58,7 +75,8 @@ header:after {
   position: absolute;
   top: 10px;
   right: 10px;
-  color: #2ecc71;
+  /* 태그 색상 변경: 밝은 파랑 */
+  color: #3498db;
   font-size: 0.9rem;
   font-style: bold;
 }
@@ -85,11 +103,13 @@ header:after {
   max-height: 90%;
   overflow-y: auto;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
-  border: 5px solid #2ecc71;
+  /* 팝업 테두리 색상 변경: 밝은 파랑 */
+  border: 5px solid #3498db;
 }
 
 .popup h2 {
-  color: #27ae60;
+  /* 팝업 제목 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   font-size: 1.5rem;
   text-align: center;
 }
@@ -125,9 +145,12 @@ header:after {
 
 .day-button {
   padding: 1rem 1.5rem;
-  background-color: #e8f8f5;
-  color: #27ae60;
-  border: 2px solid #2ecc71;
+  /* 버튼 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
+  /* 버튼 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
+  /* 버튼 테두리 색상 변경: 밝은 파랑 */
+  border: 2px solid #3498db;
   border-radius: 12px;
   font-size: 1.1rem;
   font-weight: 600;
@@ -136,7 +159,8 @@ header:after {
 }
 
 .day-button:hover {
-  background-color: #2ecc71;
+  /* 호버 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
 }
 
@@ -148,7 +172,8 @@ header:after {
 }
 
 .day-button.active {
-  background-color: #2ecc71;
+  /* 활성화 버튼 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
 }
 
@@ -158,7 +183,8 @@ header:after {
   align-items: center;
   margin-bottom: 0.7rem;
   padding: 0.5rem;
-  color: #27ae60;
+  /* 헤더 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
 }
 
 .timer-display {
@@ -168,7 +194,8 @@ header:after {
 
 .timer-display h3 {
   font-size: 1.5rem;
-  color: #27ae60;
+  /* 타이머 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   margin-bottom: 0.5rem;
 }
 
@@ -179,20 +206,23 @@ header:after {
 
 .progress-display h3 {
   font-size: 1.5rem;
-  color: #27ae60;
+  /* 진행률 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   margin-bottom: 0.5rem;
 }
 
 .progress {
   height: 100%;
-  background-color: #2ecc71;
+  /* 진행률 바 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   width: 0%;
   transition: width 0.5s ease;
   border-radius: 8px;
 }
 
 .sentence-display {
-  background-color: #e8f8f5;
+  /* 문장 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
   padding: 1.2rem;
   border-radius: 15px;
   margin-bottom: 1rem;
@@ -201,12 +231,14 @@ header:after {
   font-size: 1.3rem;
   font-weight: 500;
   color: #333;
-  border: 1px dashed #2ecc71;
+  /* 문장 테두리 색상 변경: 밝은 파랑 */
+  border: 1px dashed #3498db;
 }
 
 .instruction {
   text-align: center;
   margin-bottom: 1.5rem;
+  /* 지시문 색상 변경: 보라색 계열은 유지 (강조) */
   color: #8e44ad;
   font-weight: 500;
   font-size: 1.2rem;
@@ -232,7 +264,8 @@ header:after {
 /* 배치된 카드 컨테이너 */
 #placed-cards {
   background-color: white;
-  border: 2px dotted #2ecc71;
+  /* 배치된 카드 테두리 색상 변경: 밝은 파랑 */
+  border: 2px dotted #3498db;
   min-height: 120px;
   display: flex;
   flex-wrap: wrap;
@@ -256,9 +289,12 @@ header:after {
   display: flex;
   flex-direction: column;
   padding: 0.2rem 1.5rem;
-  background-color: #e8f8f5;
-  color: #27ae60;
-  border: 2px solid #2ecc71;
+  /* 카드 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
+  /* 카드 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
+  /* 카드 테두리 색상 변경: 밝은 파랑 */
+  border: 2px solid #3498db;
   border-radius: 10px;
   cursor: pointer;
   user-select: none;
@@ -267,7 +303,8 @@ header:after {
 }
 
 .card:hover {
-  background-color: #d5f5e3;
+  /* 카드 호버 배경색 변경: 중간 밝기의 파랑 계열 */
+  background-color: #d6eaf8;
   transform: translateY(-3px);
   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
 }
@@ -316,9 +353,12 @@ header:after {
   text-align: center;
   padding: 1rem 2rem;
   margin-top: 1rem;
-  background-color: #e8f8f5;
-  color: #27ae60;
-  border: 2px solid #2ecc71;
+  /* 결과 메시지 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
+  /* 결과 메시지 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
+  /* 결과 메시지 테두리 색상 변경: 밝은 파랑 */
+  border: 2px solid #3498db;
   border-radius: 10px;
   font-weight: 700;
   font-size: 1.2rem;
@@ -326,14 +366,14 @@ header:after {
   max-width: 100%;
 }
 
-/* 오답 메시지 스타일 */
+/* 오답 메시지 스타일 (빨간색 유지) */
 #result-message.incorrect {
   background-color: #fdecea;
   color: #e53935;
   border-color: #e53935;
 }
 
-/* 정답 메시지 스타일 */
+/* 정답 메시지 스타일 (초록색 유지 - 성공의 의미) */
 #result-message.correct {
   background-color: #e8f5e9;
   color: #43a047;
@@ -342,9 +382,12 @@ header:after {
 
 button {
   padding: 0.2rem 2rem;
-  background-color: #e8f8f5;
-  color: #27ae60;
-  border: 2px solid #2ecc71;
+  /* 버튼 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
+  /* 버튼 텍스트 색상 변경: 짙은 파랑 */
+  color: #2980b9;
+  /* 버튼 테두리 색상 변경: 밝은 파랑 */
+  border: 2px solid #3498db;
   border-radius: 10px;
   font-size: 1.1rem;
   font-weight: 600;
@@ -353,7 +396,8 @@ button {
 }
 
 button:hover {
-  background-color: #2ecc71;
+  /* 버튼 호버 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
 }
 
@@ -362,13 +406,15 @@ button:active {
 }
 
 #start-game {
-  background-color: #2ecc71;
+  /* 시작 버튼 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
   font-size: 1.2rem;
 }
 
 #check-button {
-  background-color: #2ecc71;
+  /* 확인 버튼 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
   height: 44px;
   display: flex;
@@ -380,18 +426,21 @@ button:active {
 
 #review-sentences {
   margin-top: 1.5rem;
-  background-color: #e8f8f5;
+  /* 복습 섹션 배경색 변경: 밝은 파랑 계열 */
+  background-color: #eaf2f8;
   border-radius: 15px;
   padding: 1.5rem;
   max-height: 50vh;
   overflow-y: auto;
-  border: 2px solid #2ecc71;
+  /* 복습 섹션 테두리 색상 변경: 밝은 파랑 */
+  border: 2px solid #3498db;
 }
 
 .review-item {
   margin-bottom: 1.5rem;
   padding: 1rem;
-  border-bottom: 1px dashed #2ecc71;
+  /* 복습 아이템 구분선 색상 변경: 밝은 파랑 */
+  border-bottom: 1px dashed #3498db;
   background-color: white;
   border-radius: 10px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
@@ -409,7 +458,8 @@ button:active {
   font-size: 1.1rem;
   font-weight: 500;
   margin-bottom: 0.3rem;
-  color: #2ecc71;
+  /* 한자 색상 변경: 밝은 파랑 */
+  color: #3498db;
 }
 
 /* 병음 스타일 */
@@ -432,7 +482,7 @@ button:active {
   display: none;
 }
 
-/* 모바일 최적화 */
+/* 모바일 최적화 (색상 변경 없음) */
 @media (max-width: 768px) {
   .container {
     padding: 0.8rem;
@@ -505,7 +555,8 @@ button:active {
 
 /* 시작 버튼 스타일 */
 #start-game {
-  background-color: #2ecc71;
+  /* 시작 버튼 색상 변경: 밝은 파랑 */
+  background-color: #3498db;
   color: white;
   font-size: 1.2rem;
   padding: 1rem 2.5rem;
@@ -517,7 +568,8 @@ button:active {
 }
 
 #start-game:hover {
-  background-color: #27ae60;
+  /* 시작 버튼 호버 색상 변경: 짙은 파랑 */
+  background-color: #2980b9;
   transform: translateY(-3px);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
@@ -530,11 +582,12 @@ button:active {
 #day-selection h3 {
   text-align: center;
   margin-bottom: 1.5rem;
-  color: #27ae60;
+  /* 제목 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   font-size: 1.5rem;
 }
 
-/* 흔들림 애니메이션 정의 */
+/* 흔들림 애니메이션 정의 (색상 변경 없음) */
 @keyframes shake {
   0%,
   100% {
@@ -549,13 +602,13 @@ button:active {
   }
   20%,
   40%,
-  60%,
+60%,
   80% {
     transform: translateX(5px);
   }
 }
 
-/* 흔들림 효과를 적용할 클래스 */
+/* 흔들림 효과를 적용할 클래스 (색상 변경 없음) */
 .shake {
   animation: shake 0.8s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
   transform: translate3d(0, 0, 0);
@@ -565,8 +618,10 @@ button:active {
 
 /* 시간 초과 팝업 스타일 */
 #timeout-popup .popup-content {
+  /* 배경색 변경: 연한 노란색/주황색 계열 유지 */
   background-color: rgba(255, 242, 221, 0.95);
-  border: 3px solid #2ecc71;
+  /* 테두리 색상 변경: 밝은 파랑 */
+  border: 3px solid #3498db;
   padding: 2rem;
   text-align: center;
   border-radius: 15px;
@@ -575,7 +630,8 @@ button:active {
 }
 
 #timeout-popup h2 {
-  color: #27ae60;
+  /* 제목 색상 변경: 짙은 파랑 */
+  color: #2980b9;
   font-size: 2rem;
   margin-bottom: 1rem;
 }
@@ -585,7 +641,7 @@ button:active {
   font-size: 1.2rem;
 }
 
-/* 팝업 애니메이션 */
+/* 팝업 애니메이션 (색상 변경 없음) */
 @keyframes popup-fade {
   from {
     opacity: 0;
@@ -598,9 +654,11 @@ button:active {
 }
 
 #completed-day {
-  color: #27ae60;
+  /* 완료된 Day 텍스트 색상 변경: 밝은 파랑 */
+  color: #3498db;
   text-align: center;
   font-size: 1.5rem;
   margin-bottom: 0.5rem;
   font-weight: 700;
 }
+```
